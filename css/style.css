@@ -1,0 +1,52 @@
+
+/* General Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+
+/* Welcome Section */
+
+.welcome {
+    background-color: #e8f1fa;
+    padding: 70px 20px;
+}
+
+.welcome h1 {
+    color: #123456;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+
+/* Section Headings */
+
+h2 {
+    color: #123456;
+    margin-bottom: 20px;
+}
+
+
+/* Cards */
+
+.card {
+    border: 1px solid #ddd;
+}
+
+.card-title {
+    color: #0d6efd;
+}
+
+
+/* Footer */
+
+footer {
+    margin-top: 40px;
+}
